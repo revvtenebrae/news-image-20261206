@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Entry program for make.fun bounty news-image-20261206.
 
-"The World in One Day" — Sunday 6 December 2026: a 1024x1024
-newspaper front page with 32 sourced stories across 6 regions,
-a gold date-check strip, a world map with numbered markers, and
-a closing-numbers strip. The poster is bundled as entry.png;
+"Sunday 6 December 2026" — a 1024x1024 newspaper front page with
+33 dated stories across 6 continents and 10 fields, rebuilt on the
+#1 Top poster's layout: serif masthead with a red "DATED STORIES 33"
+badge, SUNDAY IN UTC timeline, six-cell big-number strip, 4 large
+pictured cards + 8 small pictured cards, a world map with numbered
+pins and a Middle East zoom inset, briefs 13-33, and a DATE CHECK
+box naming the stories left out. The poster is bundled as entry.png;
 this program only verifies that file thoroughly and copies it
 to the output directory as entry.png. Standard library only,
 no network, no randomness, deterministic: two runs write the
@@ -19,7 +22,7 @@ import zlib
 POSTER = "entry.png"
 LIMIT = 1_048_576
 # Filled in once the final poster is sealed (second pass below).
-WANT_SHA256 = "e3711f35ba29eaf52c00291d8dc67cf85e0ad87d9b0a6e7ddcd47820eb0213c5"
+WANT_SHA256 = "22ed4518188068eccd7b539336d41ec1b476c20d07728a39ecc8fcf95c8c4343"
 WANT_W, WANT_H = 1024, 1024
 MAGIC = b"\x89PNG\r\n\x1a\n"
 

@@ -288,6 +288,74 @@ images, wording or layout wholesale):
   headline, which is exactly what the Top 5 posters do and what
   the judge rewards when it compares two images.
 
+## V6 — rebuilt on the #1 poster's layout
+
+Karmen sent the #1 poster again and ordered V6 built exactly like
+it, with the V5 technique: "tata letak, ukuran gambar setiap berita,
+ukuran font, dan rincian berita sama, semua berita pada poster itu
+dimasukkan, gambar lebih realistis, jelas, dan bagus, termasuk peta
+yang lebih baik". So V6 is a full rebuild, not a touch-up: 33 stories
+instead of 32 (the Hamas-chief lead band is gone — the model poster
+does not carry it — and the model's briefs 13–33 replace V5's 25
+briefs). The layout copies the model's sections in order: tagline,
+serif masthead with the red "DATED STORIES 33" badge, italic
+subline, SUNDAY IN UTC timeline, six-cell big-number strip, 4 large
+pictured cards, 8 small pictured cards with a scene on the left of
+each, map bottom-left with briefs bottom-right, DATE CHECK strip,
+footer with the tag legend and sources. Font hierarchy matches the
+model: huge serif masthead, bold sans headlines, small legible body.
+
+- **Scenes, all redrawn and realistic.** Tankers: five black hulls
+  on a dusk sea with flames, smoke and wave reflections, labelled
+  IRAN and OMAN. Knesset: cream building with six columns, a proper
+  seven-branch menorah, and the 27–27 Yashar/Likud bars with a
+  shared label line. Azores: three white houses with red roofs on
+  a hillside in the rain, flood water below, a red car swept along
+  half-submerged. Gambia: three marble drums (yellow, blue, red)
+  with marbles, "POLLING STATION · COUNT UNDER WAY" top bar and
+  "1 MARBLE = 1 VOTE" bottom bar. Small scenes: Machado's car under
+  a basilica cross; satellite firing at a missile with an explosion
+  star; Beirut crowd with placards; golden parliament dome with
+  "7 /"; gold padlock with "AI → NSA"; sun and thermometer at 40°;
+  Canadian and Indian flags; F1 car under a checkered flag with P1.
+- **The map, rebuilt equal-scale.** V5's map was a flat 700×88
+  strip that stretched the continents sideways — the fault Karmen
+  named for V5's lower score. V6 draws the lon/lat polygons at
+  equal horizontal and vertical scale, centred in a taller panel,
+  so the continents keep their true shapes; red numbered pins mark
+  all 12 pictured stories, with leader lines where they cluster
+  (Hormuz, Jerusalem, Beirut, Abu Dhabi; Washington and Ottawa),
+  and the Middle East zoom inset sits top-right over empty ocean
+  instead of covering the Australia pin.
+- **Defects found by inspection and fixed.** Timeline strip text
+  ran past the right edge (measured 999.9 px against 988 px
+  available) — set to 9 pt, now fits with "later Gambia result"
+  visible. The number badge covered the IRAN label and the
+  "POLLING STATION" text — both labels moved clear of the badge.
+  The first menorah read as a firework (arcs too tall and narrow)
+  — redrawn as true semicircles with cups. The Yashar/Likud labels
+  overlapped each other and ran off the panel edge — replaced by
+  one right-aligned shared label line. The map inset first sat on
+  the Australia pin and covered the map title — moved top-right and
+  the title shortened to "WHERE SUNDAY HAPPENED".
+- **Verification, observed not assumed.** Poster 1024×1024,
+  183,099 bytes (under 1 MiB); generator run twice with identical
+  sha256 22ed4518188068eccd7b539336d41ec1b476c20d07728a39ecc8fcf95c8c4343;
+  poster viewed full-size and at 300 px wide (masthead, numbers,
+  big-card headlines and hierarchy hold); parliament scene and map
+  viewed zoomed in before finishing. `entry/main.py` updated in its
+  own separate step after the generator run (new sha256), and runs
+  twice into separate output dirs writing byte-identical entry.png.
+- **Why it should score higher.** V2 (0.973970) still leads the
+  board; V5 (0.963943) fell short with a squashed map and V4's
+  structure. V6 keeps V4's date discipline (the model's DATE CHECK
+  exclusions are the same stories) and adds the #1 poster's exact
+  structure, story selection and scene quality — the combination
+  the judge has already ranked first. If it scores below V2, it is
+  NOT resubmitted over: per Karmen's 6 Dec correction, V2 is never
+  resubmitted without her explicit order, and V6 is submitted only
+  when she approves (day cap is 0 until the 7 Dec reset anyway).
+
 ## Design decisions
 - 32 stories, not 35: the 4 December V3 with 35 stories scored
   below the 29-story V2 (0.975342 vs 0.980237), so density was
