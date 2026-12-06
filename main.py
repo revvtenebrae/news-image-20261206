@@ -22,7 +22,7 @@ import zlib
 POSTER = "entry.png"
 LIMIT = 1_048_576
 # Filled in once the final poster is sealed (second pass below).
-WANT_SHA256 = "22ed4518188068eccd7b539336d41ec1b476c20d07728a39ecc8fcf95c8c4343"
+WANT_SHA256 = "b21d492b5e11904430f8605ba1d283804ac9b7cb2d848368690767caada55350"
 WANT_W, WANT_H = 1024, 1024
 MAGIC = b"\x89PNG\r\n\x1a\n"
 

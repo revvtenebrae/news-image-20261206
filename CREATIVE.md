@@ -356,6 +356,48 @@ model: huge serif masthead, bold sans headlines, small legible body.
   resubmitted without her explicit order, and V6 is submitted only
   when she approves (day cap is 0 until the 7 Dec reset anyway).
 
+## V6.1 — the map, coloured by region and taller (map-only fix)
+
+- **What changed, and only this.** Karmen (6 Dec 20:02 WIB):
+  V6's map was still wrong — a short flat strip, every continent
+  the same beige, while the reference map colours each region
+  differently and shows a much taller view. The panel is taller
+  (220 → 244 px; room found by tightening the gaps between the
+  sections above it by 2 px each — no text, font, scene or card
+  size changed anywhere on the page) and the drawn map is taller
+  and coloured by region, exactly the reference's approach:
+  Americas pale green, Europe lavender, Africa green, Asia tan,
+  Middle East sandy orange, Oceania pale cream, pale-blue sea,
+  "Colour = region" caption, red numbered pins for all 12
+  pictured stories, Middle East zoom inset moved to the empty
+  south Atlantic/Indian Ocean at the bottom centre so it hides no
+  land (top-right would now cover Siberia, bottom-right southern
+  Australia). Pin 8 (Delhi) is offset down-right so it no longer
+  collides with pins 1 and 12 in the Hormuz cluster.
+- **One honest deviation from the brief as written.** The task
+  said to keep the lon/lat polygons at equal horizontal and
+  vertical scale and just make the panel taller. That cannot work:
+  at equal scale a world map is ~2.8:1 wide, so inside any taller
+  panel the land stays a ~118 px flat strip with sea above and
+  below — exactly the fault Karmen called out. The reference
+  itself does not use equal scale: its schematic continents are
+  about twice as tall as a true equirectangular projection would
+  draw them. So this map uses separate horizontal/vertical scales
+  (land fills ~92% of the panel height), the same way the
+  reference does. Pins are projected with the same scales, so
+  they still sit on the right places.
+- **Verification, observed not assumed.** Poster 1024×1024,
+  184,086 bytes (under 1 MiB); generator run twice with identical
+  sha256 b21d492b5e11904430f8605ba1d283804ac9b7cb2d848368690767caada55350;
+  poster viewed full-size and at 300 px wide (masthead, numbers,
+  headlines and hierarchy hold); the map viewed zoomed in, and
+  the Middle East zoom inset viewed zoomed in — all four inset
+  pins (1, 2, 7, 12) are present and legible, and no other story,
+  headline, scene or brief changed anywhere on the page.
+  `entry/main.py` updated in its own separate step after the
+  generator run (new sha256), and runs twice into separate output
+  dirs writing byte-identical entry.png.
+
 ## Design decisions
 - 32 stories, not 35: the 4 December V3 with 35 stories scored
   below the 29-story V2 (0.975342 vs 0.980237), so density was

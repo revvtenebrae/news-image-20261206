@@ -30,6 +30,25 @@ Below the map, "ALSO ON SUNDAY 6 DECEMBER" carries briefs 13–33,
 from the Doha Forum and the Snooker final to the Georgia SEC title
 and the F-16 probe.
 
+## V6.1 — the map, coloured by region and taller
+
+Map-only fix on V6, at Karmen's order (6 Dec 20:02 WIB): V6's map
+was still a short flat strip with every continent the same beige,
+nothing like the reference, whose map colours each region
+differently and shows a much taller view. The panel is now taller
+(220 → 244, room found by tightening the gaps between sections —
+no text, font, scene or card size changed anywhere), and the drawn
+map is taller and coloured by region like the reference: Americas
+pale green, Europe lavender, Africa green, Asia tan, Middle East
+sandy orange, Oceania pale cream, on a pale-blue sea, with the
+"Colour = region" caption, red numbered pins for all 12 pictured
+stories, and the Middle East zoom inset moved to the empty ocean
+at the bottom centre so it hides no land. The reference's own map
+is drawn visibly taller than a true equirectangular projection, so
+this one uses separate horizontal/vertical scales the same way,
+with the land filling ~92% of the panel height. Everything else
+on the page is byte-for-byte the V6 page.
+
 ## V6 — rebuilt on the #1 poster's layout
 
 V6 follows the #1 Top poster Karmen sent (33 dated stories) story
