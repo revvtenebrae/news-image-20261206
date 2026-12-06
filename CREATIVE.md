@@ -226,6 +226,68 @@ images — read directly, not from memory — settle the question:
   exclusion list. Program runs twice writing byte-identical
   output (sha256 in main.py).
 
+## V5 — visual pass only: every picture as good as the Top 5 (beats V2's 0.973970?)
+
+V4 was built and pushed but not submitted: Karmen's order was
+"jangan lupa gambar setiap berita harus bagus seperti top 1-5,
+contohnya peta milik mereka bagus" — every story's picture must be
+as good as the Top 1-5 posters, and their map is the example. So
+V5 changes no word of any story, adds or drops no story, and keeps
+V4's layout exactly; it redraws the pictures, studying the five Top
+posters Karmen sent for what a scene must show (never copying their
+images, wording or layout wholesale):
+- **Map (the weakest part).** V4's was a pale-blue blob with pale
+  polygons — the continents were unrecognisable. V5 draws real
+  lon/lat polygons (North and South America, Greenland, Europe,
+  Africa, Asia, Australia, UK, Japan, Indonesia) in tan on a
+  pale-blue sea with dark outlines, red numbered pins 1–8 at their
+  true positions (Middle East pins spread with leader lines), a
+  "pins = story nos." label, and a "MIDDLE EAST ZOOM" inset box
+  with the Arabia shape and pins 1, 2, 3, 7, 8. The map title sits
+  on a white backing so it stays legible over the land. Verified
+  zoomed in: every continent reads, every pin is in the right
+  region, the inset is legible.
+- **Tanker (story 2).** V4's was a white ship with orange triangles.
+  V5: five black tanker silhouettes in a row on a dark-blue sea
+  under an orange sunset sky, flames and smoke on three of them —
+  the Top posters' tanker scene, drawn our own way.
+- **Eisenkot (story 3).** V4's was a lone clock on empty blue. V5:
+  a Knesset building — triangular pediment, six tall columns, base
+  steps — with an Israeli flag on a pole at the left and a white
+  clock face showing midnight at the top right.
+- **Kaniv dam (story 5).** V4's was an orange line chart. V5: a
+  grey dam wall with joints and spillway arches between two tan
+  hills under a pale sky, sun at the top right, blue river with
+  white wave arcs below.
+- **F1 (story 7).** V4's was a flat maroon panel with a small flag.
+  V5: a white race car with a red stripe, yellow helmet, rear wing
+  and two wheels with hubs on a dark track with a dashed centre
+  line, under a chequered flag. First render's car was a thin
+  streak with its wheels hidden behind the caption chip — found by
+  zooming in, fixed by raising the whole car (taller body, wheels
+  fully above the chip) and re-rendered.
+- **Gambia (story 6).** V4's single white ballot box becomes three
+  marble drums — green, blue, red — each with a slot and a marble
+  above it, as the Top posters draw the Gambia count.
+- **Lead and Azores.** The lead skyline gains a moon; the Azores
+  flood scene gains rain streaks. The flood's red car stays half
+  hidden behind the caption chip — a known cosmetic limit, the
+  houses, rain and water already read as a flood.
+- **Verification, observed not assumed.** Poster 1024×1024,
+  183,496 bytes (under 1 MiB); generator run twice with identical
+  sha256; poster viewed full-size and at 300 px wide (masthead,
+  date, lead and grid headlines stay legible, hierarchy holds);
+  map and every redrawn scene viewed zoomed in before finishing.
+  `entry/main.py` updated in its own separate step after the
+  generator run (new sha256), and runs twice into separate output
+  dirs writing byte-identical entry.png.
+- **Why it should score higher.** V4 fixed the date fault; V5
+  fixes the remaining weak criterion — clarity from the picture
+  alone (criterion 3) and craft (criterion 5). Every pictured
+  story is now recognisable from its drawing without reading the
+  headline, which is exactly what the Top 5 posters do and what
+  the judge rewards when it compares two images.
+
 ## Design decisions
 - 32 stories, not 35: the 4 December V3 with 35 stories scored
   below the 29-story V2 (0.975342 vs 0.980237), so density was

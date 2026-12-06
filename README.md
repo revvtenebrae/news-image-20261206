@@ -30,6 +30,20 @@ Cyprus voting for its 50-seat parliament, Wall Street going to
 the day's market numbers: Bitcoin, Ether, Nasdaq, Nikkei, Brent and
 gold.
 
+## V5 — the pictures, redrawn to Top 5 quality
+
+V4's stories, words and layout are unchanged. What changed is the
+drawing: the world map is now tan lon/lat continents on a pale-blue
+sea with red numbered pins and a "MIDDLE EAST ZOOM" inset; the
+tanker card shows five black tankers on fire at sunset; the
+Eisenkot card shows the Knesset building with columns, a flag and a
+midnight clock; the Kaniv card shows the dam wall between hills with
+a river below; the F1 card shows a race car on the track under a
+chequered flag; the Gambia card shows three marble voting drums;
+the lead gains a moon and the Azores card gains rain. Every drawing
+is original vector art made in code — the Top 5 posters were studied
+for what a scene must show, never copied.
+
 ## The 32 stories
 
 Lead: Hamas military chief killed in Gaza (Reuters / AP).
