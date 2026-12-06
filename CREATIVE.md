@@ -77,6 +77,32 @@ sourced on the page.
 Bitcoin $43,793 −2.91%; Ether $1,392.59 −1.63%; Nasdaq −2.37%;
 Nikkei −2.70%; Brent $91.63 −1.41%; Gold $3,783.30 +0.33%.
 
+## V2 — same 32 stories, clearer pictures (beats V1's 0.952076)
+V1's dev rate was 0.952076 (8W/3D/1L). Diagnosis against the judge's
+criteria in order: date and breadth were strong; the weak spot was
+criterion 3 (each story clear from its picture alone) and criterion 5
+(craft). V1's grid scenes were abstract blobs — a yellow blob for the
+Gaza strike, a white helmet for the mine, a plain ship with no fire
+for the tankers, a bare target, bare columns, a lone missile shape —
+and two scenes spilled over their cards. V2 changes only the pictures,
+not one word of any story:
+- Every scene is now clipped to its own card, so nothing spills over
+  the card above it.
+- Lead: jagged starburst with smoke over the skyline, plus a
+  "GAZA CITY — OVERNIGHT STRIKE" caption.
+- Mine: pale mountain, black tunnel mouth, yellow truck.
+- Tanker: flames on deck and smoke, so "on fire" is visible.
+- Fort Hood: a gavel instead of a bare target.
+- Eisenkot: a clock above the parliament columns (the deadline).
+- Ukraine: a dam wall with arches, water, and an incoming streak.
+- Gambia ballot box kept, check enlarged; Senegal brief icon is now
+  a house instead of a second boat.
+- Each grid scene carries a short caption chip naming its place or
+  subject ("STRAIT OF HORMUZ", "KANIV DAM, UKRAINE", ...), tying
+  picture to story at a glance. Map markers 2 and 3 spread further
+  apart. Poster verified at full size and at 300 px wide; program
+  runs twice writing byte-identical output (sha256 in main.py).
+
 ## Design decisions
 - 32 stories, not 35: the 4 December V3 with 35 stories scored
   below the 29-story V2 (0.975342 vs 0.980237), so density was
