@@ -25,54 +25,53 @@ sourced on the page.
    on a Gaza City apartment; Hamas confirms his death. Fifth
    commander of the wing since Oct 2023. Sources: Reuters, AP.
 
-### Grid — six illustrated cards
-2. **Reko Diq: 8 hostages killed** — Militants storm Barrick's
-   copper-gold mine in Balochistan; 8 hostages killed, 7 attackers
-   dead. Barrick suspends all work. Sources: AP, Barrick.
-3. **F-16 down near Hormuz; pilot saved** — A US F-16 went down
-   near the Strait of Hormuz; the pilot was rescued by an uncrewed
-   drone boat. US officials now say an Iranian missile is the likely
-   cause; Tehran blames friendly fire. Sources: WSJ, CENTCOM.
-4. **Hasan executed by firing squad** — Ex-Army major Nidal Hasan,
-   who killed 13 at Fort Hood in 2009, is executed at Fort Hood —
-   the first US military execution since 1961. Sources: CNN, US Army.
-5. **Eisenkot deadline ends tonight** — Israel's Gadi Eisenkot must
+### Grid — six illustrated cards (V4; Fort Hood, Reko Diq and the F-16 are out — see the V4 section below)
+2. **Iran says five oil tankers are on fire in Hormuz** — IRGC navy
+   says five tankers on 'unauthorised routes' caught fire; one hit
+   off the Emirates, 33 aboard, safe. Tagged CLAIM. Source: IRGC
+   via Al Jazeera.
+3. **Eisenkot deadline ends tonight** — Israel's Gadi Eisenkot must
    tell the president by Sunday night he has a government, or seek
    14 more days, in his bid to oust Netanyahu. Source: Reuters.
-6. **Ukraine: 12 dead, dam targeted** — Russian drone and missile
-   attacks since Friday kill 12 across Ukraine; the Kaniv
-   hydroelectric dam on the Dnipro is among the targets.
-   Sources: Horizon, AP.
-7. **Gambia counts: Barrow leads** — President Adama Barrow leads
+4. **Floods sweep cars through Azores streets** — Torrential rain
+   floods São Miguel island; cars wash down streets in overnight
+   videos; five people are hurt. Source: Al Jazeera 00:21 UTC.
+5. **Ukraine: 12 dead, dam targeted** — Russian drone and missile
+   attacks kill 12 across Ukraine; the Kaniv hydroelectric dam on
+   the Dnipro is among the targets. Sources: Horizon, AP.
+6. **Gambia counts: Barrow leads** — President Adama Barrow leads
    the count with 49.9% as 64% of results are in, ahead of Darboe
    on 27.9%, in his bid for a third term. Sources: IEC, Alkamba Times.
+7. **F1 finale in Abu Dhabi** — Isack Hadjar starts from his first
+   pole in the season finale; lights out 13:00 UTC, with McLaren's
+   Piastri fifth on the grid. Sources: Formula 1, Reuters.
 
-### The World in Brief — 25 one-liners
+### The World in Brief — 25 one-liners (V4)
 8. **Meta bars 1.54m teen accounts in Australia** — Reuters.
-9. **Hadjar takes first F1 pole in Abu Dhabi** — Reuters.
-10. **Papua unrest toll rises to 62** — AP.
-11. **Senegal president visits Bargny families** — Horizon.
-12. **Three migrants die in Channel in 2 days** — Horizon.
-13. **Surfer killed by shark in New South Wales** — Horizon.
-14. **France halves Russian tourist visas** — Horizon.
-15. **Houthis threaten Riyadh tower and Aramco HQ** — Horizon.
-16. **Hezbollah launches political campaign** — Horizon.
-17. **Machado convoy stoned in Venezuela** — Horizon.
-18. **DRC fighting nears Uvira** — Horizon.
-19. **UK may back NATO shooting down Russian missiles** — Le Monde.
-20. **CIA: Russia won't end Ukraine war this winter** — SCMP.
-21. **Lavrov: Moscow will 'never' accept Ukraine in NATO** — Politico.
-22. **China fires water cannon at Philippine boat** — The Hindu.
-23. **Madagascar seeks arrest of ex-president Rajoelina** — Jeune Afrique.
-24. **NZ Labour wins second election recount** — Straits Times.
-25. **MI6 chief warns of 'catastrophic' AI risks** — ABC.
-26. **Search for MH370 resumes** — Straits Times.
-27. **Sri Lanka arrests 120 in online-scam raids** — Straits Times.
-28. **Ecuador floods kill 1, three missing** — Al Jazeera.
-29. **Azores floods injure 5, displace dozens** — Al Jazeera.
-30. **Three die as market collapses in East Java** — The Hindu.
-31. **Northern Cyprus votes: 227,642 choose 50 MPs** — Bosphorus News.
-32. **Iran claims 5 tankers on fire in Hormuz** — IRGC / Reuters.
+9. **N. Cyprus votes: 227,642 pick 50 MPs** — Bosphorus News.
+10. **Wall Street goes 23-hour trading** — Nasdaq.
+11. **Doha Forum closes Sunday** — AP.
+12. **Gukesh must win Game 10 for chess title** — FIDE.
+13. **India: 7 states ratify women's quota** — Horizon.
+14. **Ladakh: Congress leads first 8-council count** — Times of India.
+15. **Senegal president visits Bargny families** — Horizon.
+16. **Three migrants die in Channel in 2 days** — Horizon.
+17. **Surfer killed by shark in New South Wales** — Horizon.
+18. **France halves Russian tourist visas** — Horizon.
+19. **Houthis threaten Riyadh tower and Aramco HQ** — Horizon.
+20. **Hezbollah launches political campaign** — Horizon.
+21. **DRC fighting nears Uvira** — Horizon.
+22. **UK may back NATO shooting down Russian missiles** — Le Monde.
+23. **CIA: Russia won't end Ukraine war this winter** — SCMP.
+24. **Lavrov: Moscow will 'never' accept Ukraine in NATO** — Politico.
+25. **US rebukes China over water-cannon clash** — Reuters.
+26. **Madagascar seeks arrest of ex-president Rajoelina** — Jeune Afrique.
+27. **NZ Labour wins second election recount** — Straits Times.
+28. **Search for MH370 resumes** — Straits Times.
+29. **Sri Lanka arrests 120 in online-scam raids** — Straits Times.
+30. **Ecuador floods kill 1, three missing** — Al Jazeera.
+31. **Three die as market collapses in East Java** — The Hindu.
+32. **Georgia take third SEC title in a row** — Yahoo Sports.
 
 ## Closing numbers (close of 6 December 2026, Horizon indicators)
 Bitcoin $43,793 −2.91%; Ether $1,392.59 −1.63%; Nasdaq −2.37%;
@@ -157,6 +156,76 @@ Top 5's ~0.99. Top 1-5 analysis (live leaderboard, 6 Dec 11:54 UTC):
   - Nothing else changes: same lead, same 32-story total, same
     date-check strip, region bar, map, market strip, layout.
 
+## V4 — the date correction: out go the non-6-Dec stories, in comes the Top 5 pattern (beats V2's 0.973970?)
+
+V3's dev rate was 0.967945 (11W/1D/0L), below V2's 0.973970, so V2
+was resubmitted and stands as the live final entry. Karmen then
+sent the five Top 1-5 posters themselves for correction, and the
+images — read directly, not from memory — settle the question:
+- **The date finding.** Posters 1, 2, 3 and 4 all name the same
+  stories in their DATE CHECK strips as NOT 6 December news: the
+  Fort Hood firing-squad execution (Sat 5 Dec), the Reko Diq mine
+  attack (Fri night / Sat), and the US F-16 loss near Hormuz
+  (Fri 4 Dec); poster 5's strip says the same, listing Reko Diq
+  and the F-16 as carried-over, not Sunday news. Our V2 pictured
+  Fort Hood and Reko Diq, and V3 added the F-16 as a pictured card
+  — the wrong direction, and the most likely reason V3 scored
+  below V2. The tanker-claim story IS 6 December news (00:01 UTC)
+  and belongs as a CLAIM-tagged card, not as settled fact.
+- **Two more V3 briefs failed the same test** against the posters:
+  the MI6 AI warning (poster 5's strip: Fri 5 Dec) and the Papua
+  unrest toll of 62 (poster 5's strip: Fri 4 Dec) are out; the
+  water-cannon brief is reframed on its Sunday angle, the US
+  rebuke (poster 3: the firing was Saturday, the rebuke Sunday).
+  The Machado convoy brief is dropped too — poster 2 dates it
+  Sat 5, and posters 1 and 5 disagree, so the disputed item goes.
+- **The structural pattern, quoted from the images.** All five
+  share: a serif masthead with a story-count badge ("33 DATED
+  STORIES", "34 DATED STORIES", "50 DATED STORIES", "29 SOURCED
+  STORIES · 13 DRAWN SCENES"); a "SUNDAY IN UTC" timeline strip
+  with times; a big-number strip (5–6 numbers with labels);
+  stories numbered 1–N throughout with map pins matching the
+  numbers; a HOW SURE tag on every big card (CONFIRMED / REPORTED
+  / CLAIM / OFFICIAL / TODAY / SCHEDULED / COUNTING / DEADLINE)
+  with a legend; a "WHY IT MATTERS" line on the big cards; a
+  source line on every card; and a bottom DATE CHECK box naming
+  the excluded stories with their real dates. Lead stories across
+  all five: Hamas chief killed in Gaza, the tanker claim, the
+  Eisenkot deadline, the Gambia marble count, Azores floods,
+  Hadjar / the F1 finale. Counts: 33, 33, 34, 50 and 29 stories;
+  12–15 pictured, the rest one-line briefs with sources.
+- **V4 applies that pattern to our own page** (own words, own
+  drawings, nothing copied): 32 stories, 13 pictured scenes
+  (lead + 6 grid + 5 brief icons + map). New: timeline strip,
+  big-number strip (5 tankers · 4 killed in Gaza · 48/61 seats ·
+  49.9% Barrow · 227,642 Cyprus voters · 58 laps), numbered
+  badges 1–32, HOW SURE chips on lead + grid, WHY IT MATTERS on
+  lead + grid, a HOW SURE legend, and a red DATE CHECK box naming
+  the excluded stories. Grid now: tanker claim (CLAIM, scene
+  restored), Eisenkot (DEADLINE), Azores floods (CONFIRMED, new
+  flood scene), Ukraine/Kaniv (REPORTED), Gambia (COUNTING), F1
+  finale (TODAY 13:00, chequered-flag scene). Briefs gain Wall
+  Street 23-hour trading, Doha Forum closes, Gukesh Game 10,
+  Ladakh count, India women's quota, Georgia's SEC title; the
+  Gambia figure stays 49.9% at 64% counted (10:00 GMT IEC) and
+  the number strip matches it, so no two tallies disagree on the
+  page. Region bar recounts Middle East 7 / Europe 9 /
+  Asia-Pacific 6 / Americas 3 / Africa 4 / Oceania 3.
+- **Verification, observed not assumed.** Poster rendered at full
+  size and at 300 px: masthead, date, lead and grid headlines
+  stay legible and the hierarchy holds at 300 px. First render
+  had four defects, all found by inspection and fixed: masthead
+  badge and timeline clipped at the right edge (badge moved,
+  timeline shortened); the tanker card's WHY line collided with
+  its source line (body shortened to two lines); the bottom DATE
+  CHECK box was pushed off the canvas (layout trimmed ~30 px:
+  grid 142→138, map 92→88, brief rows 34→32, sources to one
+  line); and three WHY lines ran past their card edges
+  (shortened). Second render: every WHY line fits, the timeline
+  ends at "21:59 Eisenkot", the DATE CHECK box shows the full
+  exclusion list. Program runs twice writing byte-identical
+  output (sha256 in main.py).
+
 ## Design decisions
 - 32 stories, not 35: the 4 December V3 with 35 stories scored
   below the 29-story V2 (0.975342 vs 0.980237), so density was
@@ -164,6 +233,7 @@ Top 5's ~0.99. Top 1-5 analysis (live leaderboard, 6 Dec 11:54 UTC):
 - The map markers for Gaza, Jerusalem, Kyiv and Hormuz are spread
   with leader lines because those places are genuinely close
   together on a world map.
-- The Hormuz and Reko Diq stories are worded as claims / reports
-  ("Iran claims", "Barrick suspends") rather than as settled fact
-  where verification was still open at build time.
+- The tanker story is worded as a claim ("Iran says", CLAIM tag)
+  rather than as settled fact, because only one side has spoken;
+  every other card carries its own HOW SURE tag instead of hiding
+  the uncertainty in the body text.
