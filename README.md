@@ -30,6 +30,28 @@ Below the map, "ALSO ON SUNDAY 6 DECEMBER" carries briefs 13–33,
 from the Doha Forum and the Snooker final to the Georgia SEC title
 and the F-16 probe.
 
+## V6.2 — the map: all 33 pins, region-coloured pins, stronger sea
+
+Map-only fix on V6.1, at Karmen's order (6 Dec 20:10 WIB): the map
+view still did not match the reference — it pinned only the 12
+pictured stories, its sea was near-white, and every pin was red.
+The reference pins ALL 33 stories, colours its pins by region,
+and its sea is a clearly visible pale blue. So the map now pins
+every story 1–33: green for the Americas, blue for Europe, purple
+for Asia, orange for Africa, teal for Oceania, red for the Middle
+East (those 7 pins live in the zoom inset only, with a dashed red
+box marking the region on the main map, exactly like the
+reference), and dark for the two global/space stories (9 AI, 23
+SpaceX) that the reference also colours dark. Crowded pins are
+fanned out with short leader lines — the US east cluster (9/28/29
+Washington, 17/27/30 New York), 14/24 in the UK, 8/19 in India,
+18/20 in Africa — so no two pin numbers overlap; a pairwise check
+of all 33 pin centres confirms it. The sea is now the reference's
+pale blue (sampled ~#B3D1E9), inside the inset too. The inset is
+slightly larger (136×56) so all 7 Middle East pins fit. Land
+keeps V6.1's region colours and taller view; nothing else on the
+page changed.
+
 ## V6.1 — the map, coloured by region and taller
 
 Map-only fix on V6, at Karmen's order (6 Dec 20:02 WIB): V6's map

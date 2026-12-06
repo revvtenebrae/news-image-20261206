@@ -398,6 +398,47 @@ model: huge serif masthead, bold sans headlines, small legible body.
   generator run (new sha256), and runs twice into separate output
   dirs writing byte-identical entry.png.
 
+## V6.2 — the map: all 33 pins, region-coloured pins, stronger sea (map-only fix)
+
+- **What changed, and only this.** Karmen (6 Dec 20:10 WIB):
+  "view petanya samakan saja dengan foto referensi, jumlah pin,
+  warna pin, disamakan juga, warna lautnya juga di tambahkan" —
+  make the map view the same as the reference photo: same pin
+  count, same pin colours, and the sea colour added. The reference
+  map was studied zoomed in: it pins all 33 stories, colours pins
+  by region (green Americas, blue Europe, purple Asia, orange
+  Africa, teal Oceania, red Middle East, dark for the two
+  global/space stories 9 and 23), and its sea is a clearly visible
+  pale blue (sampled ~#B3D1E9). So: all 33 stories are now pinned
+  (26 on the main map + 7 Middle East pins in the zoom inset only,
+  with a dashed red box marking the zoom region on the main map,
+  exactly like the reference); pins are coloured by region with a
+  white outline so each stays legible on its own region-coloured
+  land; the sea is now (179, 209, 233), inside the inset too; the
+  inset is enlarged to 136×56 so all 7 Middle East pins fit. Land
+  keeps V6.1's region colours and taller view. No story, headline,
+  scene, brief, number or layout outside the map panel changed.
+- **Crowding, solved by measurement, not by eye.** The US east
+  cluster (9/28/29 Washington, 17/27/30 New York), 14/24 in the
+  UK, 8/19 in India and 18/20 in Africa all sit within a few
+  pixels of each other at true scale, so each is fanned out with
+  a short leader line from its true anchor dot. A pairwise check
+  of all 26 main-map pin centres found exactly one collision
+  (pins 3 Azores and 27 UN, 12.2 px apart); pin 27 was moved
+  further out and the re-check passes with zero pairs under
+  18 px; the 7 inset pins pass with zero pairs under 11 px.
+  Total pins counted on the rendered map: 33.
+- **Verification, observed not assumed.** Poster 1024×1024,
+  189,953 bytes (under 1 MiB); generator run twice with identical
+  sha256 25b79491c407608b81a2dd47c631fd23d131cf32a9d714a03253ee5b279dedda;
+  poster viewed full-size and at 300 px wide (masthead, numbers,
+  headlines and hierarchy hold); the map viewed zoomed in and the
+  inset viewed zoomed in — all 33 pins present and legible, sea
+  clearly blue, dashed zoom box visible. `entry/main.py` updated
+  in its own separate step after the generator run (new sha256),
+  and runs twice into separate output dirs writing byte-identical
+  entry.png.
+
 ## Design decisions
 - 32 stories, not 35: the 4 December V3 with 35 stories scored
   below the 29-story V2 (0.975342 vs 0.980237), so density was
