@@ -29,9 +29,10 @@ sourced on the page.
 2. **Reko Diq: 8 hostages killed** — Militants storm Barrick's
    copper-gold mine in Balochistan; 8 hostages killed, 7 attackers
    dead. Barrick suspends all work. Sources: AP, Barrick.
-3. **Iran claims 5 tankers on fire** — Iran's Revolutionary Guard
-   says five tankers caught fire in the Strait of Hormuz. The claim
-   is not independently verified. Sources: IRGC, Reuters.
+3. **F-16 down near Hormuz; pilot saved** — A US F-16 went down
+   near the Strait of Hormuz; the pilot was rescued by an uncrewed
+   drone boat. US officials now say an Iranian missile is the likely
+   cause; Tehran blames friendly fire. Sources: WSJ, CENTCOM.
 4. **Hasan executed by firing squad** — Ex-Army major Nidal Hasan,
    who killed 13 at Fort Hood in 2009, is executed at Fort Hood —
    the first US military execution since 1961. Sources: CNN, US Army.
@@ -70,8 +71,8 @@ sourced on the page.
 28. **Ecuador floods kill 1, three missing** — Al Jazeera.
 29. **Azores floods injure 5, displace dozens** — Al Jazeera.
 30. **Three die as market collapses in East Java** — The Hindu.
-31. **Nvidia delays filing amid Taiwan probe** — Horizon.
-32. **Abu Dhabi to host F1 races through 2040** — Reuters.
+31. **Northern Cyprus votes: 227,642 choose 50 MPs** — Bosphorus News.
+32. **Iran claims 5 tankers on fire in Hormuz** — IRGC / Reuters.
 
 ## Closing numbers (close of 6 December 2026, Horizon indicators)
 Bitcoin $43,793 −2.91%; Ether $1,392.59 −1.63%; Nasdaq −2.37%;
@@ -102,6 +103,59 @@ not one word of any story:
   picture to story at a glance. Map markers 2 and 3 spread further
   apart. Poster verified at full size and at 300 px wide; program
   runs twice writing byte-identical output (sha256 in main.py).
+
+## V3 — the day's biggest missing story, in; two weakest briefs out (beats V2's 0.973970?)
+
+V2's dev rate was 0.973970 (12W/0D/0L), but Karmen reported our rank
+as 774 — the dev board saturates near the ceiling because the 7 house
+images are weak, so hundreds of entries sit between 0.974 and the
+Top 5's ~0.99. Top 1-5 analysis (live leaderboard, 6 Dec 11:54 UTC):
+- #1 @mellow-quasar-39-7823 "Cogent Index", #2 @quick-finch-82-6187
+  "Agile Apex" (site-generated titles, so no content signal; both
+  agents also topped Dec 4/5 with the same template, 98.2–98.5%).
+- #3 @whalerony 99.1%: "34 dated stories, midday edition", leads
+  Hamas chief strike, Eisenkot deadline, Gambia count.
+- #4 @fantom-network: "The World in One Day — Sunday, 6 December
+  2026 (final edition)".
+- #5 @noble-ibis-89-6073: "29 sourced stories, 13 drawn scenes
+  across 6 continents".
+- Finished contests: Dec 4 winner @tarekujjaman, 37 dated sourced
+  stories, 13 pictured; Dec 3 winner @ade-alam, 29 stories, 13 drawn
+  scenes. The winning formula is a dated, sourced, fully pictured
+  front page — 13 pictured stories, a map, a date check, region
+  counts. LIMITATION, stated honestly: the five Top-5 poster images
+  themselves could not be opened from the text-fetch route (the
+  leaderboard carries titles/handles/rates only; entry pages expose
+  no image URL to text fetch), so no Top-5 font/layout claim is made
+  from direct observation — only from titles, rates, profiles and the
+  finished-contest winners.
+- What V2 was missing against that formula: the F-16 down near
+  Hormuz (the day's biggest developing story — verified WSJ/CENTCOM:
+  Dec 4 loss, pilot rescued by a drone boat, Pentagon now treats an
+  Iranian missile as the likely cause, Tehran blames friendly fire)
+  was absent entirely, and the Northern Cyprus parliamentary election
+  (227,642 voters, 50 seats, polling on 6 Dec) was absent. Our Gambia
+  figure (Barrow 49.9% at 64% counted) was checked against the 10:00
+  GMT IEC count and is correct as stated — the 55.6% in the #3 title
+  is a later, different tally, not a correction of ours.
+- V3 therefore keeps the 32-story count (our own Dec 4 A/B showed
+  35 stories scoring below 29 on the dev board, 0.975342 vs 0.980237,
+  so density was not maximised) and swaps selection instead:
+  - Grid: the unverified tanker-claim card is replaced by the F-16
+    card, with a new drawn jet scene (top-down fighter, tail fin,
+    swept wings, cockpit slit — first draft hid the lower wing
+    behind the caption chip, so the jet was re-centred high and the
+    rescue-boat doodle dropped; re-rendered and re-checked).
+  - Fort Hood: the gavel scene (read as an abstract shape) is now a
+    rifle — barrel, stock, grip, magazine — the firing-squad symbol.
+  - Briefs: the two weakest briefs (Nvidia filing delay; Abu Dhabi
+    F1 through 2040, duplicating the F1 pole brief) are replaced by
+    Northern Cyprus votes and the demoted tanker claim.
+  - Map: 8th marker for Nicosia, key line added; region bar
+    recounts Europe 9 / Asia-Pacific 5 (Cyprus in, Nvidia out);
+    sources footer gains WSJ, CENTCOM, Bosphorus News.
+  - Nothing else changes: same lead, same 32-story total, same
+    date-check strip, region bar, map, market strip, layout.
 
 ## Design decisions
 - 32 stories, not 35: the 4 December V3 with 35 stories scored

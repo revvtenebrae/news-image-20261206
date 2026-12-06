@@ -14,21 +14,25 @@ with numbered markers shows where the seven big stories happened.
 The lead story is Israel saying it killed Nafiz Sabih, head of Hamas's
 armed wing, in an overnight strike on Gaza City. Six more stories get
 illustrated cards — the Reko Diq mine attack in Pakistan (8 hostages
-killed, Barrick suspends work), Iran's claim that five tankers caught
-fire in the Strait of Hormuz, the execution of Nidal Hasan by firing
-squad at Fort Hood (the first US military execution since 1961),
-Gadi Eisenkot's Sunday-night deadline to form an Israeli government,
-12 dead in Russian strikes on Ukraine with the Kaniv dam targeted,
-and Adama Barrow leading the count in Gambia's presidential election.
-Below the map, "THE WORLD IN BRIEF" carries 25 more sourced stories,
-the first five with small drawn scenes. A closing strip carries the
-day's market numbers: Bitcoin, Ether, Nasdaq, Nikkei, Brent and gold.
+killed, Barrick suspends work), a US F-16 down near the Strait of
+Hormuz with the pilot rescued by an uncrewed drone boat (US officials
+now say an Iranian missile is the likely cause; Tehran blames friendly
+fire), the execution of Nidal Hasan by firing squad at Fort Hood (the
+first US military execution since 1961), Gadi Eisenkot's Sunday-night
+deadline to form an Israeli government, 12 dead in Russian strikes on
+Ukraine with the Kaniv dam targeted, and Adama Barrow leading the count
+in Gambia's presidential election. Below the map, "THE WORLD IN BRIEF"
+carries 25 more sourced stories, the first five with small drawn scenes,
+including Northern Cyprus voting for its 50-seat parliament and Iran's
+claim that five tankers caught fire in the Strait of Hormuz. A closing
+strip carries the day's market numbers: Bitcoin, Ether, Nasdaq, Nikkei,
+Brent and gold.
 
 ## The 32 stories
 
 Lead: Hamas military chief killed in Gaza (Reuters / AP).
-Grid: Reko Diq hostages killed (AP / Barrick); Iran claims 5 tankers
-on fire (IRGC / Reuters); Hasan executed by firing squad (CNN / US
+Grid: Reko Diq hostages killed (AP / Barrick); F-16 down near Hormuz,
+pilot saved (WSJ / CENTCOM); Hasan executed by firing squad (CNN / US
 Army); Eisenkot deadline ends tonight (Reuters); Ukraine: 12 dead,
 dam targeted (Horizon / AP); Gambia counts: Barrow leads (IEC /
 Alkamba Times).
@@ -50,8 +54,9 @@ wins second election recount (Straits Times); MI6 chief warns of
 Times); Sri Lanka arrests 120 in online-scam raids (Straits Times);
 Ecuador floods kill 1, three missing (Al Jazeera); Azores floods
 injure 5, displace dozens (Al Jazeera); three die as market
-collapses in East Java (The Hindu); Nvidia delays filing amid Taiwan
-probe (Horizon); Abu Dhabi to host F1 races through 2040 (Reuters).
+collapses in East Java (The Hindu); Northern Cyprus votes: 227,642
+choose 50 MPs (Bosphorus News); Iran claims 5 tankers on fire in
+Hormuz (IRGC / Reuters).
 
 ## How to run
 
